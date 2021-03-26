@@ -1,1 +1,1 @@
-### Welcome to the wiki for Group 6
+### This project is a music player based in the python programming language
