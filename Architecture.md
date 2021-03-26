@@ -11,4 +11,3 @@ The engine layer will be responsible for the main logic of the music player and 
 
  
 The display layer would be responsible for the main outputs of the music player. The primary output intended for the project is a console interface. The console would be used to display the current playlist of files that have been imported, as well as the data regarding the currently playing track – updated each time a new track is played. The layer would also deal with user commands, by providing a continuous prompt for entering console commands, which once entered, will be validated internally, and used as string parameters for determining which engine function is required to be executed.  
-
