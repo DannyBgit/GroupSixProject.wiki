@@ -1,4 +1,4 @@
-The program will be written using the Python using procedural code. The program will import the PyGame to perform the audio-related functionality.  
+![](https://imgur.com/a/baHGxjC)The program will be written using the Python using procedural code. The program will import the PyGame to perform the audio-related functionality.  
 
  
 The program will have 3 application layers: data, engine and display. 
