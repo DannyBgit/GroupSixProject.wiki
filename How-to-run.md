@@ -13,5 +13,5 @@ Method 2
 4. Find the Main.py file
 5. Open the Configuration drop down menu at the top of the window, next to the green run button.
 6. Select the "Edit Configurations..." option and a window will pop up
-7. Select Python 3.9 as the interpreter and remove the "src\Engine" from the end of the Working Directory path
-8 Click Apply and OK, and run the Main.py file.
+7. Select Python 3.9 as the interpreter and remove the "src\Engine" from the end of the Working Directory path.
+8. Click Apply and OK, and run the Main.py file.
