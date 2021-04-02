@@ -1,6 +1,6 @@
 1. Download the project zip file and unzip the project files
 2. Open the folder as a PyCharm project
-3. Set the sources root directory
+3. Set the sources root directory:
 
 Method 1
 * Within PyCharm, go to File>Settings>Project:Project Structure
