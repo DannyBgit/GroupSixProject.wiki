@@ -7,7 +7,7 @@ Method 1
 * Right click on the GroupSixProject-main folder located inside the outermost folder (next to the .idea file) and selected Sources from the context menu.
 
 Method 2
-* In the Project window, which displays the directory structure, find the GroupSixProject-main folder located inside the outermost folder
+* In the Project window of PyCharm, which displays the directory structure, find the GroupSixProject-main folder located inside the outermost folder
 * Right click the directory and find the "Mark Directory as" option in the context menu and select Sources Root
 
 4. Find the Main.py file
